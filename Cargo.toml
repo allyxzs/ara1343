@@ -1,0 +1,18 @@
+[package]
+name = "ara1343"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1343 Classic Cinema Explorer - local film connection graph, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1343"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1343"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
